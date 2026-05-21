@@ -1,0 +1,57 @@
+.dark-mode{
+    background-color: #1b2233;
+    color: white;
+}
+
+
+
+.dark-mode nav{
+    background-color: #1b2233;
+}
+
+
+
+.dark-mode .flower-card,
+.dark-mode .details-card,
+.dark-mode .suggestion-card,
+.dark-mode .hero-text{
+    background-color: #333;
+    color: white;
+}
+
+
+
+.dark-mode input,
+.dark-mode textarea{
+    background-color: #2b2b2b;
+    color: white;
+    border: 2px solid #6f7ad8;
+}
+
+
+.dark-mode .btn,
+.dark-mode .back-btn{
+    background-color: #6f7ad8;
+}
+
+
+
+.dark-mode #searchInput{
+    background-color: #2b2b2b;
+    color: #6f7ad8;
+}
+
+
+
+.dark-mode .hero{
+
+    background: linear-gradient(
+        rgb(93, 127, 221),
+        rgba(0,0,0,0.5)
+    ),
+    url('https://i.pinimg.com/736x/15/89/50/158950410a53de803513cd4b47dd613b.jpg');
+
+    background-size: cover;
+    background-position: center;
+}
+
